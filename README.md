@@ -222,5 +222,6 @@ Each experiment will build on the concepts and engineering practices established
 
 ---
 
-**AI Engineering Lab**  
-*From fundamentals to production-grade AI systems.*
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
