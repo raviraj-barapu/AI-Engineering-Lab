@@ -188,10 +188,10 @@ Prompt engineering is one layer of an overall LLM application quality strategy.
 
 | Artifact | Location |
 |---|---|
-| Prompt comparison | `src/prompt_comparison.py` |
-| Temperature comparison | `src/generation_consistency.py` |
-| Evaluation framework | `docs/llm-evaluation-rubric.md` |
-| Technical glossary | `docs/glossary.md` |
+| Prompt comparison | `../src/prompt_comparison.py` |
+| Temperature comparison | `../src/generation_consistency.py` |
+| Evaluation framework | `llm-evaluation-rubric.md` |
+| Technical glossary | `../../../docs/glossary.md` |
 
 ## 9. Completion Review
 
