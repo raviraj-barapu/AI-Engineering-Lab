@@ -279,8 +279,64 @@ The following concepts were encountered and applied during our first LLM API exp
 | HLD / LLD | Described system architecture and implementation |
 
 ---
+## 7. Engineering Lab 01.2 — Controlled LLM Generation
 
-## 7. Glossary Maintenance Rules
+### Temperature
+
+**Level:** Intermediate
+
+Temperature is a generation parameter that influences the variation in token selection when a language model generates a response.
+
+Higher temperature settings generally allow more variation, while lower settings generally produce less variation.
+
+**Example:** We compared temperature settings of 0.2 and 0.8 using the same model and prompt.
+
+### Sampling
+
+**Level:** Intermediate
+
+Sampling is the process through which a language model selects the next token from its probability distribution during generation.
+
+Generation parameters such as temperature influence this selection process.
+
+### Prompt Engineering
+
+**Level:** Beginner
+
+Prompt engineering is the practice of designing and refining instructions, context and constraints to guide a language model towards a desired response.
+
+**Example:** We compared basic, structured and evidence-based prompts in Engineering Lab 01.2.
+
+### Evidence Grounding
+
+**Level:** Intermediate
+
+Evidence grounding is the practice of ensuring that generated statements are supported by supplied information or identifiable evidence.
+
+It involves distinguishing established facts from assumptions, hypotheses and unsupported claims.
+
+### Repeatability
+
+**Level:** Intermediate
+
+Repeatability describes the degree to which an experiment produces similar results when repeated under comparable conditions.
+
+**Example:** We executed the same prompt three times at each temperature setting to observe output variation.
+
+### Evaluation Rubric
+
+**Level:** Intermediate
+
+An evaluation rubric is a defined set of criteria and scoring guidance used to assess the quality of an output consistently.
+
+**Example:** The AI Engineering Lab uses Fact Preservation, Hypothesis Discipline, Recommendation Consistency and Output Completeness as its initial core evaluation dimensions.
+
+### Structured Prompting
+
+**Level:** Beginner
+
+Structured prompting organises instructions, context, constraints and expected output sections to guide a language model towards a more organised response.
+## 8. Glossary Maintenance Rules
 
 1. Add new technical terms when they are introduced in an experiment.
 2. Prefer clear definitions before introducing complex terminology.
