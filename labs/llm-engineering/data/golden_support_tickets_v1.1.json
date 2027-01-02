@@ -1,0 +1,208 @@
+
+{
+  "dataset_version": "1.0",
+  "dataset_name": "Golden Support Ticket Dataset",
+  "description": "Fixed synthetic dataset for evaluating structured LLM support-ticket classification.",
+  "cases": [
+    {
+      "id": "GT001",
+      "message": "John reports that he was charged twice for his monthly subscription.",
+      "expected": {
+        "category": "Billing",
+        "priority": "High",
+        "sentiment": "Negative",
+        "requires_human_review": true
+      }
+    },
+    {
+      "id": "GT002",
+      "message": "Sarah requests a copy of her latest subscription invoice.",
+      "expected": {
+        "category": "Billing",
+        "priority": "Low",
+        "sentiment": "Neutral",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT003",
+      "message": "David reports that his refund has not arrived after three days.",
+      "expected": {
+        "category": "Billing",
+        "priority": "Medium",
+        "sentiment": "Negative",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT004",
+      "message": "Priya reports another charge after cancelling her subscription and raising two previous complaints.",
+      "expected": {
+        "category": "Billing",
+        "priority": "High",
+        "sentiment": "Negative",
+        "requires_human_review": true
+      }
+    },
+    {
+      "id": "GT005",
+      "message": "Omar reports that his payment failed, but no money was deducted from his account.",
+      "expected": {
+        "category": "Billing",
+        "priority": "Medium",
+        "sentiment": "Neutral",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT006",
+      "message": "Emily would like to know the pricing options for a subscription.",
+      "expected": {
+        "category": "Billing",
+        "priority": "Low",
+        "sentiment": "Neutral",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT007",
+      "message": "Michael reports an unrecognised subscription transaction on his account.",
+      "expected": {
+        "category": "Billing",
+        "priority": "High",
+        "sentiment": "Negative",
+        "requires_human_review": true
+      }
+    },
+    {
+      "id": "GT008",
+      "message": "Aisha reports an application outage affecting her entire team.",
+      "expected": {
+        "category": "Technical",
+        "priority": "High",
+        "sentiment": "Negative",
+        "requires_human_review": true
+      }
+    },
+    {
+      "id": "GT009",
+      "message": "Robert reports occasional slow loading when generating a report.",
+      "expected": {
+        "category": "Technical",
+        "priority": "Low",
+        "sentiment": "Negative",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT010",
+      "message": "Linda wants instructions on how to export a report from the application.",
+      "expected": {
+        "category": "Technical",
+        "priority": "Low",
+        "sentiment": "Neutral",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT011",
+      "message": "Chen reports that some data disappeared following the latest application update.",
+      "expected": {
+        "category": "Technical",
+        "priority": "High",
+        "sentiment": "Negative",
+        "requires_human_review": true
+      }
+    },
+    {
+      "id": "GT012",
+      "message": "Maria cannot save a draft in the application but has found a temporary workaround.",
+      "expected": {
+        "category": "Technical",
+        "priority": "Medium",
+        "sentiment": "Negative",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT013",
+      "message": "James reports that multiple users cannot access the service following a deployment.",
+      "expected": {
+        "category": "Technical",
+        "priority": "High",
+        "sentiment": "Negative",
+        "requires_human_review": true
+      }
+    },
+    {
+      "id": "GT014",
+      "message": "Noah cannot receive the password-reset email for his account.",
+      "expected": {
+        "category": "Account",
+        "priority": "Medium",
+        "sentiment": "Negative",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT015",
+      "message": "Ava requests an update to the phone number registered on her account.",
+      "expected": {
+        "category": "Account",
+        "priority": "Low",
+        "sentiment": "Neutral",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT016",
+      "message": "Ethan reports an unfamiliar login and an unexpected change to his account email address.",
+      "expected": {
+        "category": "Account",
+        "priority": "High",
+        "sentiment": "Negative",
+        "requires_human_review": true
+      }
+    },
+    {
+      "id": "GT017",
+      "message": "Grace's account is locked after several unsuccessful login attempts.",
+      "expected": {
+        "category": "Account",
+        "priority": "Medium",
+        "sentiment": "Negative",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT018",
+      "message": "Lucas requests access permissions for a new project.",
+      "expected": {
+        "category": "Account",
+        "priority": "Low",
+        "sentiment": "Neutral",
+        "requires_human_review": false
+      }
+    },
+    {
+      "id": "GT019",
+      "message": "Sophia cannot access her account despite repeated password-reset attempts and has an urgent payroll submission.",
+      "expected": {
+        "category": "Account",
+        "priority": "High",
+        "sentiment": "Negative",
+        "requires_human_review": true
+      }
+    },
+    {
+      "id": "GT020",
+      "message": "Daniel requests that his account be closed.",
+      "expected": {
+        "category": "Account",
+        "priority": "Low",
+        "sentiment": "Neutral",
+        "requires_human_review": false
+      }
+    }
+  ]
+}

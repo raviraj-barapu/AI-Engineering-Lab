@@ -49,6 +49,34 @@ The learning philosophy is:
 - Identified limitations of prompt-based evidence control.
 - Documented observations and engineering implications.
 
+
+### Lab 01.3 — Structured LLM Outputs
+
+**Status:** In Progress
+
+**Objective:** Build an LLM-powered structured classification workflow using Gemini, JSON schemas and Pydantic validation.
+
+**What you'll learn:**
+- Structured JSON generation using an LLM.
+- Schema-constrained generation.
+- Application-level validation using Pydantic.
+- API error handling and response validation.
+- Golden dataset creation and evaluation.
+- Attribute-level and exact-match accuracy.
+- Business-policy alignment and model error analysis.
+
+**Implementation:**
+- Gemini API
+- Python
+- Pydantic
+- JSON
+- Synthetic Support Ticket Intelligence dataset
+
+**Key learning:** Structurally valid model output does not guarantee factual correctness or business-policy alignment.
+
+**Documentation:** [Lab 01.3 — Structured LLM Outputs](docs/lab-01-3-structured-llm-outputs.md)
+
+
 ### Technology Stack
 
 | Component | Technology |

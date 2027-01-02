@@ -1,0 +1,564 @@
+{
+    "run_id": "run_20270102_101526",
+    "timestamp_utc": "2027-01-02T10:17:22.608315+00:00",
+    "dataset_version": "1.0",
+    "model": "gemini-3.5-flash-lite",
+    "temperature": 0.2,
+    "request_interval_seconds": 5,
+    "max_attempts": 3,
+    "metrics": {
+        "total_cases": 20,
+        "successful_predictions": 20,
+        "failed_predictions": 0,
+        "coverage_percentage": 100.0,
+        "attribute_accuracy": {
+            "category": {
+                "correct": 19,
+                "evaluated": 20,
+                "accuracy_percentage": 95.0
+            },
+            "priority": {
+                "correct": 15,
+                "evaluated": 20,
+                "accuracy_percentage": 75.0
+            },
+            "sentiment": {
+                "correct": 16,
+                "evaluated": 20,
+                "accuracy_percentage": 80.0
+            },
+            "requires_human_review": {
+                "correct": 15,
+                "evaluated": 20,
+                "accuracy_percentage": 75.0
+            }
+        },
+        "exact_match_accuracy": {
+            "correct": 13,
+            "evaluated": 20,
+            "accuracy_percentage": 65.0
+        }
+    },
+    "results": [
+        {
+            "case_id": "GT001",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Billing",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true
+            },
+            "predicted": {
+                "customer_name": "John",
+                "category": "Billing",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true,
+                "summary": "John reports being charged twice for his monthly subscription."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT002",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Billing",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Sarah",
+                "category": "Billing",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false,
+                "summary": "Sarah is requesting a copy of her latest subscription invoice."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT003",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Billing",
+                "priority": "Medium",
+                "sentiment": "Negative",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "David",
+                "category": "Billing",
+                "priority": "Medium",
+                "sentiment": "Neutral",
+                "requires_human_review": true,
+                "summary": "David is reporting that his refund has not arrived after three days."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": false,
+                "requires_human_review": false
+            },
+            "exact_match": false,
+            "error": null
+        },
+        {
+            "case_id": "GT004",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Billing",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true
+            },
+            "predicted": {
+                "customer_name": "Priya",
+                "category": "Billing",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true,
+                "summary": "Priya has been charged again after cancelling her subscription, despite having raised two previous complaints."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT005",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Billing",
+                "priority": "Medium",
+                "sentiment": "Neutral",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Omar",
+                "category": "Billing",
+                "priority": "Medium",
+                "sentiment": "Neutral",
+                "requires_human_review": false,
+                "summary": "Omar reported a failed payment where no money was deducted from his account."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT006",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Billing",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Emily",
+                "category": "Billing",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false,
+                "summary": "Emily is inquiring about subscription pricing options."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT007",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Billing",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true
+            },
+            "predicted": {
+                "customer_name": "Michael",
+                "category": "Billing",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true,
+                "summary": "Michael reported an unrecognized subscription transaction on his account."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT008",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Technical",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true
+            },
+            "predicted": {
+                "customer_name": "Aisha",
+                "category": "Technical",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true,
+                "summary": "Aisha reports an application outage affecting her entire team."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT009",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Technical",
+                "priority": "Medium",
+                "sentiment": "Negative",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Robert",
+                "category": "Technical",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false,
+                "summary": "Robert reported occasional slow loading issues when generating a report."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": false,
+                "sentiment": false,
+                "requires_human_review": true
+            },
+            "exact_match": false,
+            "error": null
+        },
+        {
+            "case_id": "GT010",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Technical",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Linda",
+                "category": "Technical",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false,
+                "summary": "Linda is asking for instructions on how to export a report from the application."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT011",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Technical",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true
+            },
+            "predicted": {
+                "customer_name": "Chen",
+                "category": "Technical",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true,
+                "summary": "Chen reports data disappearance following the latest application update."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT012",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Technical",
+                "priority": "Medium",
+                "sentiment": "Negative",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Maria",
+                "category": "Technical",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false,
+                "summary": "Maria is unable to save drafts in the application but has found a temporary workaround."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": false,
+                "sentiment": false,
+                "requires_human_review": true
+            },
+            "exact_match": false,
+            "error": null
+        },
+        {
+            "case_id": "GT013",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Technical",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true
+            },
+            "predicted": {
+                "customer_name": "James",
+                "category": "Technical",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true,
+                "summary": "James reports multiple users cannot access the service after a deployment."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT014",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Account",
+                "priority": "Medium",
+                "sentiment": "Negative",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Noah",
+                "category": "Account",
+                "priority": "Medium",
+                "sentiment": "Neutral",
+                "requires_human_review": true,
+                "summary": "Noah is unable to receive the password-reset email for his account."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": false,
+                "requires_human_review": false
+            },
+            "exact_match": false,
+            "error": null
+        },
+        {
+            "case_id": "GT015",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Account",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Ava",
+                "category": "Account",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false,
+                "summary": "Ava requested an update to the phone number registered on her account."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT016",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Account",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true
+            },
+            "predicted": {
+                "customer_name": "Ethan",
+                "category": "Account",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true,
+                "summary": "Ethan reported an unfamiliar login and an unexpected change to his account email address."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT017",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Account",
+                "priority": "Medium",
+                "sentiment": "Negative",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Grace",
+                "category": "Account",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true,
+                "summary": "Grace's account is locked due to multiple failed login attempts."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": false,
+                "sentiment": true,
+                "requires_human_review": false
+            },
+            "exact_match": false,
+            "error": null
+        },
+        {
+            "case_id": "GT018",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Account",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Lucas",
+                "category": "Technical",
+                "priority": "Medium",
+                "sentiment": "Neutral",
+                "requires_human_review": true,
+                "summary": "Lucas is requesting access permissions for a new project."
+            },
+            "attribute_results": {
+                "category": false,
+                "priority": false,
+                "sentiment": true,
+                "requires_human_review": false
+            },
+            "exact_match": false,
+            "error": null
+        },
+        {
+            "case_id": "GT019",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Account",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true
+            },
+            "predicted": {
+                "customer_name": "Sophia",
+                "category": "Account",
+                "priority": "High",
+                "sentiment": "Negative",
+                "requires_human_review": true,
+                "summary": "Sophia cannot access her account after multiple password reset attempts, which is urgent due to an impending payroll submission."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": true,
+                "sentiment": true,
+                "requires_human_review": true
+            },
+            "exact_match": true,
+            "error": null
+        },
+        {
+            "case_id": "GT020",
+            "status": "SUCCESS",
+            "expected": {
+                "category": "Account",
+                "priority": "Low",
+                "sentiment": "Neutral",
+                "requires_human_review": false
+            },
+            "predicted": {
+                "customer_name": "Daniel",
+                "category": "Account",
+                "priority": "Medium",
+                "sentiment": "Neutral",
+                "requires_human_review": true,
+                "summary": "Daniel requested to close his account."
+            },
+            "attribute_results": {
+                "category": true,
+                "priority": false,
+                "sentiment": true,
+                "requires_human_review": false
+            },
+            "exact_match": false,
+            "error": null
+        }
+    ]
+}

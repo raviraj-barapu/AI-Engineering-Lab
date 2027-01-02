@@ -336,7 +336,34 @@ An evaluation rubric is a defined set of criteria and scoring guidance used to a
 **Level:** Beginner
 
 Structured prompting organises instructions, context, constraints and expected output sections to guide a language model towards a more organised response.
-## 8. Glossary Maintenance Rules
+
+## 8. Engineering Lab 01.3 - Structured LLM Outputs
+
+### Schema-Constrained Generation
+A method of guiding an LLM to generate output that follows a predefined structure or schema, such as a JSON schema. Structural compliance does not guarantee factual correctness.
+
+### Pydantic
+A Python library used to validate data against declared models, types and constraints. In this lab, it validates the LLM-generated support ticket independently of the model's generation constraints.
+
+### Golden Dataset
+A curated dataset containing representative inputs and reference labels, used to evaluate a model's outputs against an agreed baseline.
+
+### Reference Labels
+Expected values assigned to dataset examples and used as the comparison baseline during model evaluation.
+
+### Attribute-Level Accuracy
+The proportion of correct predictions for an individual field or attribute, calculated across successfully evaluated records.
+
+### Exact-Match Accuracy
+The proportion of records for which every evaluated attribute matches its corresponding reference label.
+
+### Execution Coverage
+The proportion of dataset records successfully processed and evaluated. API failures should be reported separately from classification errors.
+
+### Benchmark Validity
+The degree to which a benchmark dataset and its reference labels accurately represent the intended task, business policies and evaluation objectives.
+
+## 9. Glossary Maintenance Rules
 
 1. Add new technical terms when they are introduced in an experiment.
 2. Prefer clear definitions before introducing complex terminology.
